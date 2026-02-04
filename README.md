@@ -2,7 +2,7 @@
 
 ```mermaid
 stateDiagram-v2
-    [*] --> RED : init (lightVal=LS_RED)
+    [*] --> RED : init (lightVal=RED)
 
     state "RED" as RED
     state "GREEN" as GREEN
